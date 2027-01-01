@@ -1,0 +1,23 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "LangLang Online Compilier , A Web-based platform to write, run and learn Lang-Lang Language",
+  "homepage": "https://github.com/dikshit-pathak/Lang-Lang-online-#readme",
+  "bugs": {
+    "url": "https://github.com/dikshit-pathak/Lang-Lang-online-/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dikshit-pathak/Lang-Lang-online-.git"
+  },
+  "license": "ISC",
+  "author": "Rijan Tamang",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
