@@ -1,0 +1,98 @@
+---
+title: Variables
+sidebar_position: 1
+---
+
+# Variables, Expressions, and Identifiers
+
+## Variables
+
+A **variable** stores a value that a LangLang program can use or change. Declare variables with `yoho` and constants with `setgar`.
+
+### yoho
+**yoho** declare a variable of any data type ,
+Use `yoho` when the value may change
+```langlang
+yoho score = 10;
+score = 20;
+```
+
+Variable names are declared with `yoho`, and their values can be numbers, text, booleans, or other supported data types.
+
+```langlang
+yoho isScore = false;
+isScore = true;
+```
+### setgar
+**setgar** declare a variable of constant values , which value can't be change once declared 
+```langlang
+setgar pi = 3.14;
+pi = 22/7; ❌ gives Error
+```
+
+
+## Identifiers
+
+An **identifier** is the name used to refer to a variable, function, or another declared item.
+
+```text
+playerScore
+message
+isReady
+```
+
+### Identifier rules: 
+
+- They usually begin with a letter or underscore (`_`).
+- They cannot contain spaces or punctuation such as `-` or `.`.
+- Remaining characters may contain letters, numbers, and underscores.
+- They are case-sensitive unless LangLang documentation states otherwise.
+- They should not use reserved keywords.
+
+## Expressions
+
+An **expression** is code that evaluates to a value. Expressions can contain literals, identifiers, operators, and function calls.
+
+```langlang
+yoho price = 25
+yoho quantity = 3
+yoho total = price * quantity
+```
+
+In this example, `price * quantity` is an expression. It evaluates to `75`, which is assigned to `total`.
+
+### Arithmetic expressions
+
+```langlang
+10 + 5  // Addition
+20 - 8  // Substraction
+6 * 7   // Multiplication
+20 / 4  // Division
+```
+
+### Boolean expressions
+
+```langlang
+(score >= 10)   ->   This return either True or False
+isReady && !isPaused
+```
+
+### String expressions
+
+```langlang
+yoho greeting = "Hello, LangLang"
+bhan(greeting);
+```
+
+## Identifier versus expression
+
+An identifier and an expression are related but different:
+
+- `score` is an identifier that names a variable.
+- `score + 10` is an expression that calculates a value using the variable.
+
+```langlang
+yoho score = 10
+yoho bonus = 5
+yoho finalScore = score + bonus
+```

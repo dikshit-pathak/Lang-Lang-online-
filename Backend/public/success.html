@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Account</title>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --bg: #f5f7fb;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .page-title {
+      margin: 0 0 24px;
+      font-size: 28px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(31, 41, 55, 0.06);
+      overflow: hidden;
+    }
+
+    .profile-header {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .avatar {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: white;
+      display: grid;
+      place-items: center;
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    .profile-name { margin: 0 0 6px; font-size: 22px; }
+    .profile-email { margin: 0; color: var(--muted); }
+
+    .details {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .detail {
+      padding: 22px 28px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .detail:nth-child(odd) { border-right: 1px solid var(--border); }
+
+    .label {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--muted);
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .value { font-size: 16px; font-weight: 600; }
+
+    .actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      padding: 20px 28px;
+    }
+
+    button {
+      border: 0;
+      border-radius: 8px;
+      padding: 10px 16px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .secondary { background: #eef2ff; color: var(--primary); }
+    .primary { background: var(--primary); color: white; }
+
+    @media (max-width: 600px) {
+      .container { margin: 20px auto; }
+      .profile-header { align-items: flex-start; }
+      .details { grid-template-columns: 1fr; }
+      .detail:nth-child(odd) { border-right: 0; }
+      .actions { flex-direction: column; }
+      button { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1 class="page-title">My Account</h1>
+
+    <section class="card" aria-label="Account details">
+      <header class="profile-header">
+        <div class="avatar" aria-hidden="true">JS</div>
+        <div>
+          <h2 class="profile-name">Jordan Smith</h2>
+          <p class="profile-email">jordan.smith@example.com</p>
+        </div>
+      </header>
+
+      <div class="details">
+        <div class="detail">
+          <span class="label">Name</span>
+          <span class="value">Jordan Smith</span>
+        </div>
+        <div class="detail">
+          <span class="label">Username</span>
+          <span class="value">jordan.smith</span>
+        </div>
+        <div class="detail">
+          <span class="label">Email</span>
+          <span class="value">jordan.smith@example.com</span>
+        </div>
+        <div class="detail">
+          <span class="label">Gender</span>
+          <span class="value">Not specified</span>
+        </div>
+      </div>
+
+      <footer class="actions">
+        <button class="primary" type="button">Edit Profile</button>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
